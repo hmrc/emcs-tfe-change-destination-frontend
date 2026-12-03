@@ -3,7 +3,7 @@ import sbt.*
 object AppDependencies {
 
   val playSuffix = "-play-30"
-  val hmrcBootstrapVersion = "9.11.0"
+  val hmrcBootstrapVersion = "10.9.0"
   val hmrcMongoVersion = "2.6.0"
   val catsCoreVersion   =  "2.13.0"
 
